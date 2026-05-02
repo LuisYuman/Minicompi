@@ -1,0 +1,8 @@
+grimoire GrimorioAbierto {
+    rune stone poder := 99;
+
+    ifcast (poder > 50) {
+        invoke("Poderoso");
+
+    invoke("Fin");
+}

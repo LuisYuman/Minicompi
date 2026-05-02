@@ -1,0 +1,11 @@
+grimoire EstructuraRota {
+    rune stone x := 10;
+
+    elsewise {
+        invoke("Bloque huerfano");
+    }
+
+    ritual {
+        invoke("Sin condicion");
+    }
+}

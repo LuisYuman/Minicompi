@@ -1,0 +1,11 @@
+grimoire CalculoMagico {
+    rune stone base := 10;
+    rune stone potencia := 3;
+    rune ember resultado := 10.5;
+
+    base := base * potencia;
+    resultado := resultado + 4.5;
+
+    invoke(base);
+    invoke(resultado);
+}

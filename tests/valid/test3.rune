@@ -1,0 +1,15 @@
+grimoire VerificadorDeRunas {
+    rune stone poder := 75;
+    rune stone resistencia := 40;
+    rune truth activo := light;
+
+    ifcast (poder > 50 && resistencia > 30) {
+        invoke("Mago de elite");
+    } elsewise {
+        invoke("Mago aprendiz");
+    }
+
+    ifcast (activo == light) {
+        invoke("Runa activa");
+    }
+}

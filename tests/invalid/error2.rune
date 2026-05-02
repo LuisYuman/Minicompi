@@ -1,0 +1,13 @@
+grimoire RitualesRotos {
+    rune stone contador := 0
+    rune stone limite := 10;
+
+    ritual (contador < limite {
+        invoke(contador);
+        contador := contador + 1;
+    }
+
+    ifcast vida > 0 {
+        invoke("vivo");
+    }
+}

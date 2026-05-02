@@ -1,0 +1,5 @@
+grimoire HechizoCorrompido {
+    rune stone vida@ := 100;
+    rune scroll mensaje := "Hechizo sin cerrar;
+    rune stone valor := 10 $ 5;
+}

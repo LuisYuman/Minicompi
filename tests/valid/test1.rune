@@ -1,0 +1,16 @@
+grimoire PrimerHechizo {
+    rune stone vida := 100;
+    rune scroll nombre := "Gandalf";
+
+    ifcast (vida > 50) {
+        invoke("El mago vive");
+    } elsewise {
+        invoke("El mago ha caido");
+    }
+
+    rune stone contador := 0;
+    ritual (contador < 3) {
+        invoke(contador);
+        contador := contador + 1;
+    }
+}

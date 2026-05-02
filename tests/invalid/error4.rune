@@ -1,0 +1,9 @@
+grimoire RunaInvalida {
+    rune stone #nivel := 5;
+    rune scroll titulo = "Maestro";
+    rune truth activo := light
+
+    ifcast (activo == light) {
+        invoke("Activo")
+    }
+}

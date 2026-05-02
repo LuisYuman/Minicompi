@@ -1,0 +1,31 @@
+
+==========================================
+    RUNESCRIPT - SUITE DE PRUEBAS
+==========================================
+
+
+[VALIDAS]
+./runescript tests/valid/test1.rune
+./runescript tests/valid/test2.rune
+./runescript tests/valid/test3.rune
+./runescript tests/valid/test4.rune
+./runescript tests/valid/test5.rune
+
+
+
+
+[INVALIDAS]
+Lexico y Sintactico
+./runescript tests/invalid/error1.rune
+
+Sintactico
+./runescript tests/invalid/error2.rune
+
+Sintactico
+./runescript tests/invalid/error3.rune
+
+Lexico y Sintactico
+./runescript tests/invalid/error4.rune
+
+Sintactico
+./runescript tests/invalid/error5.rune

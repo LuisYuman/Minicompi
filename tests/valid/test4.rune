@@ -1,0 +1,13 @@
+grimoire InvocacionRepetida {
+    rune stone turno := 1;
+    rune stone limite := 5;
+    rune scroll hechizo := "Fuego";
+
+    ritual (turno <= limite) {
+        invoke(hechizo);
+        invoke(turno);
+        turno := turno + 1;
+    }
+
+    invoke("Ritual completado");
+}

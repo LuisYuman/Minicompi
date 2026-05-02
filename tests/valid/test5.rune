@@ -1,0 +1,25 @@
+grimoire GrimorioFinal {
+    rune stone vida := 100;
+    rune stone mana := 50;
+    rune scroll nombre := "Archimago";
+    rune truth vivo := light;
+    forged stone NIVEL_MAX := 99;
+
+    invoke(nombre);
+
+    ifcast (vida > 0 && mana > 0) {
+        invoke("Listo para combate");
+    } elsewise {
+        invoke("Sin recursos");
+        vivo := shadow;
+    }
+
+    rune stone i := 0;
+    ritual (i < 3) {
+        mana := mana - 10;
+        i := i + 1;
+    }
+
+    invoke(mana);
+    invoke(vivo);
+}
